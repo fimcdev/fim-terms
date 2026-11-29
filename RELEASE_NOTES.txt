@@ -1,0 +1,25 @@
+FinnishMark documentation pack
+Release date: 26 November 2026
+Release version: 1.0
+Status: Initial publication
+
+Included:
+- FIM_WHITE_PAPER_V1_0.md
+- FIM_TERMS_AND_CONDITIONS_V1_0.md
+- FIM_PRIVACY_POLICY_V1_0.md
+- SOC2_ALIGNMENT_REPORT_V1_0.md
+- README.md
+- CROSS_DOCUMENT_REVIEW.md
+- FAQ.md
+
+Changelog:
+- Reference price updated from $0.01 to $0.005 per FIM. Soft cap now $2.5M, hard cap $23.66M.
+
+Release notes:
+1. All core documents retain version 1.0. The reference-price update is included in the v1.0 publication package; FIM token quantities, percentages, and total supply remain unchanged.
+2. The Terms & Conditions, White Paper, README, and SOC 2 Alignment Report describe the community-agreed treasury decision model and the separate technical role of the individual key holder operating under the pseudonym Satoshi Sisu.
+3. The treasury arrangement is a single-key-holder arrangement. The documentation does not claim that it is protected by a multi-signature wallet, escrow, or on-chain governance approval mechanism.
+4. The SOC 2 Alignment Report is a Project self-assessment and transparency document, not a SOC 2 Type I or Type II audit, attestation, or certification.
+5. The Privacy Policy's controller identity and the actual service-provider locations, roles, contracts, and international-transfer mechanisms require confirmation against the Project's real operating arrangements before publication. See CROSS_DOCUMENT_REVIEW.md.
+6. The liquidity lock remains described as planned and not yet deployed or independently verified on-chain.
+7. This pack is a documentation compilation, not legal advice or a certification of MiCA, GDPR, or SOC 2 compliance.
